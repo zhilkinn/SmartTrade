@@ -97,7 +97,10 @@ h1 em{font-style:normal;color:var(--y)}
 .honest .card{display:grid;grid-template-columns:28px 1fr;gap:12px}
 .honest .ic{color:var(--y);font-size:20px;line-height:1.2}
 .honest h3{font-size:17px}.honest p{margin-top:4px}
-.obj .ic{display:grid;place-items:center;width:28px;height:28px;border-radius:8px;background:#2a2615;font:700 15px Comfortaa,sans-serif}
+.obj .card{grid-template-columns:44px 1fr;gap:14px}
+.obj .ic{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:#2a2615}
+.obj .ic svg{width:24px;height:24px;fill:none;stroke:var(--y);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.obj .ic svg .f{fill:var(--y);stroke:none}
 .chain{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:18px}
 .chain li{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;position:relative}
 .chain li+li::before{content:"↓";position:absolute;top:-19px;left:22px;color:var(--mute);font-size:13px}
@@ -214,6 +217,7 @@ footer p+p{margin-top:10px}
 <section class="band" style="background:#181818"><div class="wrap">
  <h2>Наши ученики</h2>
  <p class="lead">Реальные истории. Без скринов прибыли — только путь и результат в навыке.</p>
+ <p class="micro" style="text-align:left;margin-top:8px">Фото и фамилии скрыты по просьбе учеников — показываем только имена и инициалы.</p>
  <div class="cases" id="cases"></div>
  <div class="nav"><button type="button" id="prev" aria-label="Предыдущий кейс">←</button><button type="button" id="next" aria-label="Следующий кейс">→</button></div>
 </div></section>
@@ -222,12 +226,12 @@ footer p+p{margin-top:10px}
  <h2>Шесть сомнений о трейдинге — и честные ответы</h2>
  <p class="lead">Мы не уговариваем. Объясняем, как есть, а решение за вами.</p>
  <div class="grid g2 obj" style="margin-top:20px">
-  <div class="card"><span class="ic">?</span><div><h3>«Это казино»</h3><p>Казино — это ставка наугад. Трейдинг — сделка по плану: заранее известны вход, стоп и размер риска. Но риск остаётся всегда, и гарантий нет.</p></div></div>
-  <div class="card"><span class="ic">?</span><div><h3>«Это мошенничество»</h3><p>Деньги на вашем счёте у выбранной вами площадки, доступа к нему у нас нет. За обучение не платите. Историю торговли наставника можно проверить. <a href="#" id="monitor">Открыть мониторинг</a></p></div></div>
-  <div class="card"><span class="ic">?</span><div><h3>«Я потеряю деньги»</h3><p>Можете. Поэтому начинаем на демосчёте, а на реальном рискуем не больше 1–2% депозита на сделку. Как работают потери — ниже.</p></div></div>
-  <div class="card"><span class="ic">?</span><div><h3>«Это слишком сложно»</h3><p>Термины и терминал разбираем по шагам, на вашем экране. Вы повторяете, наставник поправляет.</p></div></div>
-  <div class="card"><span class="ic">?</span><div><h3>«Это быстрый доход»</h3><p>Нет. Навык строится месяцами, а комиссии, спред и убыточные сделки — обычная часть работы. Убытки мы не прячем, показываем и разбираем.</p></div></div>
-  <div class="card"><span class="ic">?</span><div><h3>«Потом заставят купить курс»</h3><p>Нет. 10 уроков бесплатные, после них вы ничего не обязаны покупать. Можете торговать сами: мы зарабатываем на комиссии биржи, а не на вас.</p></div></div>
+  <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8" cy="8" r="1.3" class="f"/><circle cx="16" cy="8" r="1.3" class="f"/><circle cx="12" cy="12" r="1.3" class="f"/><circle cx="8" cy="16" r="1.3" class="f"/><circle cx="16" cy="16" r="1.3" class="f"/></svg></span><div><h3>«Это казино»</h3><p>Казино — это ставка наугад. Трейдинг — сделка по плану: заранее известны вход, стоп и размер риска. Но риск остаётся всегда, и гарантий нет.</p></div></div>
+  <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><div><h3>«Это мошенничество»</h3><p>Деньги на вашем счёте у выбранной вами площадки, доступа к нему у нас нет. За обучение не платите. Историю торговли наставника можно проверить. <a href="#" id="monitor">Открыть мониторинг</a></p></div></div>
+  <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l6 6 4-4 8 8"/><path d="M15 17h6v-6"/></svg></span><div><h3>«Я потеряю деньги»</h3><p>Можете. Поэтому начинаем на демосчёте, а на реальном рискуем не больше 1–2% депозита на сделку. Как работают потери — ниже.</p></div></div>
+  <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h4v-4h4v-4h4V7h4"/><circle cx="4" cy="19" r="1.2" class="f"/></svg></span><div><h3>«Это слишком сложно»</h3><p>Термины и терминал разбираем по шагам, на вашем экране. Вы повторяете, наставник поправляет.</p></div></div>
+  <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10M7 21h10"/><path d="M8 3c0 5 8 5 8 9s-8 4-8 9M16 3c0 5-8 5-8 9s8 4 8 9"/></svg></span><div><h3>«Это быстрый доход»</h3><p>Нет. Навык строится месяцами, а комиссии, спред и убыточные сделки — обычная часть работы. Убытки мы не прячем, показываем и разбираем.</p></div></div>
+  <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 017.6-1.7"/><circle cx="12" cy="16" r="1.3" class="f"/></svg></span><div><h3>«Потом заставят купить курс»</h3><p>Нет. 10 уроков бесплатные, после них вы ничего не обязаны покупать. Можете торговать сами: мы зарабатываем на комиссии биржи, а не на вас.</p></div></div>
  </div>
 </div></section>
 
