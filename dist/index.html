@@ -78,7 +78,8 @@ h1 em{font-style:normal;color:var(--y)}
 .cone{display:grid;gap:10px;margin-top:20px}
 .bar{display:grid;grid-template-columns:110px 1fr;gap:12px;align-items:center;font-size:14px}
 .bar .t{color:var(--mute)}.bar .tr{background:var(--card2);border-radius:10px;height:40px;overflow:hidden}
-.bar .f{height:100%;background:#3a3a3a;border-radius:10px;display:flex;align-items:center;justify-content:flex-end;padding-right:10px;font-weight:800;width:0;transition:width 1.2s ease}
+.bar .f{height:100%;background:#3a3a3a;border-radius:10px;display:flex;align-items:center;justify-content:flex-end;padding-right:10px;font-weight:800;width:0;min-width:0;white-space:nowrap;transition:width 1.2s ease}
+.bar .f[style*="width"]{min-width:58px}
 .bar.hot .f{background:var(--y);color:#141414}
 .quote{margin-top:22px;border-left:3px solid var(--y);padding:6px 0 6px 16px;font:700 19px Comfortaa,sans-serif}
 /* cases */
@@ -133,6 +134,7 @@ footer p+p{margin-top:10px}
 .sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px max(4vw,14px) calc(10px + env(safe-area-inset-bottom));background:linear-gradient(transparent,rgba(20,20,20,.96) 30%);transform:translateY(110%);transition:transform .25s}
 .sticky.on{transform:none}
 @media(min-width:860px){
+ .split .btn.main{display:inline-flex;width:auto;padding-inline:34px}
  .hero{padding:56px 0 64px}.hero .wrap{grid-template-columns:1.05fr .95fr;align-items:center;gap:48px}
  .hero .btn.main{width:auto;padding-inline:34px}.fig{height:300px}
  .g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -204,6 +206,7 @@ footer p+p{margin-top:10px}
   <h2>Практика, а не лекции</h2>
   <p class="lead">По конусу опыта Эдгара Дейла человек запоминает около 10% прочитанного и до 70% того, что проговорил и сделал сам. Поэтому каждый урок — это работа в терминале.</p>
   <p class="quote">Мы не продаём лекции. Мы вместе садимся и нажимаем кнопки.</p>
+  <a class="btn main" href="#form" data-cta="practice" style="margin-top:24px">Диагностика бесплатно →</a>
  </div>
  <div class="cone" id="cone"></div>
 </div></section>
