@@ -11,6 +11,16 @@
 <meta name="description" content="Бесплатная диагностика и 10 практических уроков трейдинга с наставником 1-на-1.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@500;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5ZH3FXNLBN"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5ZH3FXNLBN');</script>
+<!-- Yandex.Metrika counter -->
+<script>
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js','ym');
+ym(114802514,'init',{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/114802514" style="position:absolute;left:-9999px;" alt=""></div></noscript>
+<!-- /Yandex.Metrika counter -->
 <!-- Meta Pixel: вставьте код пикселя сюда (fbq init + PageView) -->
 <style>
 /* VOICE: спокойный наставник-профи, без пафоса и обещаний дохода
@@ -279,9 +289,9 @@ footer p+p{margin-top:10px}
  <form class="formcard" id="lead" novalidate>
   <div class="fields">
    <label class="l" for="name">Как вас зовут</label>
-   <input type="text" id="name" name="name" autocomplete="given-name" placeholder="Имя" required>
+   <input type="text" class="ym-disable-keys" id="name" name="name" autocomplete="given-name" placeholder="Имя" required>
    <label class="l" for="contact">Telegram или телефон</label>
-   <input type="text" id="contact" name="contact" autocomplete="tel" placeholder="@username или +7…" required>
+   <input type="text" class="ym-disable-keys" id="contact" name="contact" autocomplete="tel" placeholder="@username или +7…" required>
    <div class="err" id="e1"></div>
    <span class="l" style="display:block;font-weight:700;font-size:14px;margin:16px 0 8px">Опыт в трейдинге</span>
    <div class="opts">
@@ -418,6 +428,8 @@ f.addEventListener('submit',async e=>{e.preventDefault();
  const btn=document.getElementById('send');btn.disabled=true;btn.textContent='Отправляем…';
  if(CONFIG.webhook){try{await fetch(CONFIG.webhook,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(lead)})}catch(_){}}
  fire('Lead',{content_name:'diagnostics'});
+ try{window.ym&&ym(114802514,'reachGoal','lead_diagnostics',{exp:lead.exp,cap:lead.cap})}catch(_){}
+ try{window.gtag&&gtag('event','generate_lead',{form:'diagnostics',experience:lead.exp,capital:lead.cap})}catch(_){}
  const msg=`Здравствуйте! Я ${name}, хочу записаться на диагностику 365 Trade. Опыт: ${lead.exp}, капитал: ${lead.cap}.`;
  document.getElementById('tgw').href=CONFIG.tgManager+'?text='+encodeURIComponent(msg);
  f.classList.add('sent');f.scrollIntoView({block:'center'});
