@@ -21,7 +21,14 @@ ym(114802514,'init',{clickmap:true,trackLinks:true,accurateTrackBounce:true,webv
 </script>
 <noscript><div><img src="https://mc.yandex.ru/watch/114802514" style="position:absolute;left:-9999px;" alt=""></div></noscript>
 <!-- /Yandex.Metrika counter -->
-<!-- Meta Pixel: вставьте код пикселя сюда (fbq init + PageView) -->
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1480607390908969');
+fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1480607390908969&ev=PageView&noscript=1" alt=""></noscript>
+<!-- End Meta Pixel Code -->
 <style>
 /* VOICE: спокойный наставник-профи, без пафоса и обещаний дохода
    IDEA: торговый терминал, работающий 365 дней — свечной график как сетка календаря
@@ -344,7 +351,8 @@ const CONFIG={
  tgChannel:'https://t.me/+cUCZt3R5TxphMTQ0',
  monitor:'#'                               // ссылка на Myfxbook / стейтмент
 };
-const fire=(e,d)=>{try{window.fbq&&fbq('track',e,d||{})}catch(_){}};
+const STD=['Lead','ViewContent','InitiateCheckout','Contact'];
+const fire=(e,d,o)=>{try{window.fbq&&fbq(STD.includes(e)?'track':'trackCustom',e,d||{},o||{})}catch(_){}};
 
 const lessons=[
  ['Терминал и демосчёт','Настраиваем терминал и открываем демосчёт: торгуем виртуальными деньгами, без риска.'],
@@ -427,7 +435,7 @@ f.addEventListener('submit',async e=>{e.preventDefault();
  const lead={name,contact,exp:(F.exp.value||'не указан'),cap:(F.cap.value||'не указан'),page:location.href.split('?')[0],...utm,event_id:'lead_'+Date.now()};
  const btn=document.getElementById('send');btn.disabled=true;btn.textContent='Отправляем…';
  if(CONFIG.webhook){try{await fetch(CONFIG.webhook,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(lead)})}catch(_){}}
- fire('Lead',{content_name:'diagnostics'});
+ fire('Lead',{content_name:'diagnostics'},{eventID:lead.event_id});
  try{window.ym&&ym(114802514,'reachGoal','lead_diagnostics',{exp:lead.exp,cap:lead.cap})}catch(_){}
  try{window.gtag&&gtag('event','generate_lead',{form:'diagnostics',experience:lead.exp,capital:lead.cap})}catch(_){}
  const msg=`Здравствуйте! Я ${name}, хочу записаться на диагностику 365 Trade. Опыт: ${lead.exp}, капитал: ${lead.cap}.`;
