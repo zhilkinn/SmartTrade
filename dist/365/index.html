@@ -313,7 +313,7 @@ footer a{color:#bbb}.contacts{display:flex;flex-wrap:wrap;align-items:center;gap
    <div class="opts">
     <input type="radio" name="goal" id="c1" value="разобраться с нуля"><label for="c1">С нуля</label>
     <input type="radio" name="goal" id="c2" value="навести систему"><label for="c2">Навести систему</label>
-    <input type="radio" name="goal" id="c3" value="понять, моё ли это"><label for="c3">Понять, моё ли</label>
+    <input type="radio" name="goal" id="c3" value="понять — моё ли это"><label for="c3">Понять, моё ли</label>
    </div>
    <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
    <label class="agree"><input type="checkbox" id="agree" checked><span>Согласен с <a href="../privacy.html" target="_blank">политикой конфиденциальности</a> и даю согласие на обработку персональных данных.</span></label>
@@ -350,7 +350,7 @@ footer a{color:#bbb}.contacts{display:flex;flex-wrap:wrap;align-items:center;gap
 {
 /* === НАСТРОЙКИ: заполнить перед запуском === */
 const CONFIG={
- webhook:'',                               // URL вашего обработчика (Make/n8n/сервер → TG-бот + CRM)
+ webhook:'https://script.google.com/macros/s/AKfycbxHtCuEKjXwsv7J5iqx6AJQAZX1_hDzhusTON_Efy3almPV1m7nZkcUbnjg9s2xbSKJ/exec', // Apps Script → Notion «Заявки 365 Trade»
  tgManager:'https://t.me/odor97',    // личка менеджера/наставника
  tgChannel:'https://t.me/+cUCZt3R5TxphMTQ0',
 };
@@ -435,7 +435,7 @@ f.addEventListener('submit',async e=>{e.preventDefault();
  if(!document.getElementById('agree').checked){e2.textContent='Нужно согласие с политикой конфиденциальности';return}
  const lead={name,contact,exp:(F.exp.value||'не указан'),goal:(F.goal.value||'не указана'),page:location.href.split('?')[0],...utm,event_id:'lead_'+Date.now()};
  const btn=document.getElementById('send');btn.disabled=true;btn.textContent='Отправляем…';
- if(CONFIG.webhook){try{await fetch(CONFIG.webhook,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(lead)})}catch(_){}}
+ if(CONFIG.webhook){const body=JSON.stringify(lead);let sent=false;try{sent=navigator.sendBeacon&&navigator.sendBeacon(CONFIG.webhook,new Blob([body],{type:'text/plain;charset=UTF-8'}))}catch(_){}if(!sent){try{await fetch(CONFIG.webhook,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=UTF-8'},body})}catch(_){}}}
  fire('Lead',{content_name:'diagnostics'},{eventID:lead.event_id});
  try{window.ym&&ym(114802514,'reachGoal','lead_diagnostics',{exp:lead.exp,goal:lead.goal})}catch(_){}
  try{window.gtag&&gtag('event','generate_lead',{form:'diagnostics',experience:lead.exp,goal:lead.goal})}catch(_){}
