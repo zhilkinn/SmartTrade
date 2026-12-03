@@ -128,6 +128,7 @@ h1 em{font-style:normal;color:var(--y)}
 .chain li+li::before{content:"↓";position:absolute;top:-19px;left:22px;color:var(--mute);font-size:13px}
 .chain span{color:var(--mute);font-size:15px}.chain b{font:700 20px Comfortaa,sans-serif;white-space:nowrap}
 .chain li.bad{border-color:var(--red);background:#2a1715}.chain li.bad b{color:var(--red);font-size:17px}
+.chain li.good{border-color:var(--green);background:#16261a}.chain li.good b{color:var(--green);font-size:17px}
 .rules{margin:10px 0 0;padding-left:20px;color:var(--mute)}.rules li{margin-top:6px}.rules li::marker{color:var(--y)}
 /* form */
 .formcard{background:var(--card);border:1.5px solid var(--y);border-radius:22px;padding:22px}
@@ -156,6 +157,8 @@ details p{padding:0 16px 16px;color:var(--mute)}
 /* footer */
 footer{border-top:1px solid #222;padding:32px 0 110px;color:#8a8a8a;font-size:13px}
 footer p+p{margin-top:10px}
+footer a{color:#bbb}.contacts{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.tg{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:#ddd;font-weight:700}.tg:hover span{text-decoration:underline}
 .sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px max(4vw,14px) calc(10px + env(safe-area-inset-bottom));background:linear-gradient(transparent,rgba(20,20,20,.96) 30%);transform:translateY(110%);transition:transform .25s}
 .sticky.on{transform:none}
 @media(min-width:860px){
@@ -179,30 +182,30 @@ footer p+p{margin-top:10px}
 <section class="hero"><div class="wrap">
  <div>
   <span class="badge"><i></i>Бесплатная диагностика с наставником</span>
-  <h1>Научитесь торговать с наставником: <em>10&nbsp;уроков бесплатно</em></h1>
-  <p class="lead">Начнём с разбора вашей ситуации: опыт, капитал, цели. Потом 10 практических уроков 1-на-1 — торгуем вместе, вы нажимаете кнопки сами.</p>
+  <h1>Научитесь анализировать финансовые рынки с наставником: <em>10&nbsp;уроков бесплатно</em></h1>
+  <p class="lead">Начнём с разбора вашей ситуации: опыт, знания, цели. Потом 10 практических уроков 1-на-1: разбираем механику рынка на учебном демосчёте, а вы всё повторяете сами.</p>
   <a class="btn main" href="#form" data-cta="hero">Записаться на диагностику →</a>
   <p class="micro" style="text-align:left">Без оплаты · 15 минут · Zoom или Telegram</p>
-  <div class="chips"><span>Форекс</span><span>Криптовалюта</span><span>Для новичков и с опытом</span></div>
+  <div class="chips"><span>Финансовые рынки</span><span>Технический анализ</span><span>Для новичков и с опытом</span></div>
  </div>
  <div class="term" aria-hidden="true">
-  <div class="term-h"><b>XAUUSD · H1</b><span>урок 8 · живая сделка</span><span class="pos">риск 1%</span></div>
+  <div class="term-h"><b>Учебный график</b><span>урок 3 · демо</span><span class="pos">риск 1%</span></div>
   <div class="fig"><svg id="chart"></svg></div>
   <div class="term-f"><div>Вход<b>по плану</b></div><div>Стоп<b>до входа</b></div><div>Решение<b>ваше</b></div></div>
  </div>
 </div></section>
 
 <div class="marq" aria-hidden="true"><div>
- <span>10 уроков бесплатно</span><span>Форекс и крипта</span><span>Любая биржа на ваш выбор</span><span>Старт на демосчёте</span><span>Риск-менеджмент в каждой сделке</span><span>Рынок работает 365 дней — мы тоже</span>
- <span>10 уроков бесплатно</span><span>Форекс и крипта</span><span>Любая биржа на ваш выбор</span><span>Старт на демосчёте</span><span>Риск-менеджмент в каждой сделке</span><span>Рынок работает 365 дней — мы тоже</span>
+ <span>10 уроков бесплатно</span><span>Учебный демосчёт</span><span>Анализ графиков</span><span>Работа 1-на-1 с наставником</span><span>Риск-менеджмент в каждой сделке</span><span>Рынок работает 365 дней — мы тоже</span>
+ <span>10 уроков бесплатно</span><span>Учебный демосчёт</span><span>Анализ графиков</span><span>Работа 1-на-1 с наставником</span><span>Риск-менеджмент в каждой сделке</span><span>Рынок работает 365 дней — мы тоже</span>
 </div></div>
 
 <section class="band"><div class="wrap">
  <h2>Что вы получаете</h2>
  <div class="grid g3" style="margin-top:20px">
   <div class="card"><div class="num">1-на-1</div><p>Личный наставник, а не вебинар на тысячу человек. Разбираем ваши сделки, а не абстрактные примеры.</p></div>
-  <div class="card"><div class="num">10</div><p>Бесплатных практических уроков: от настройки терминала до своей стратегии и живой сделки.</p></div>
-  <div class="card"><div class="num">0 ₽</div><p>За обучение. После уроков ничего не обязаны покупать — можете торговать дальше сами.</p></div>
+  <div class="card"><div class="num">10</div><p>Бесплатных практических уроков: от настройки терминала до своей стратегии и разбора сделок с наставником.</p></div>
+  <div class="card"><div class="num">Бесплатно</div><p>Диагностика и 10 уроков. После них вы ничего не обязаны покупать — можете продолжать самостоятельно.</p></div>
  </div>
 </div></section>
 
@@ -213,7 +216,7 @@ footer p+p{margin-top:10px}
  </div>
  <div class="grid steps" style="margin-top:20px">
   <div class="card"><span class="n">1</span><div><h3>Оставляете заявку</h3><p>Минута на форму. Менеджер напишет в Telegram и подберёт время.</p></div></div>
-  <div class="card"><span class="n">2</span><div><h3>Разбор 15 минут</h3><p>Смотрим ваш опыт, знания, капитал и цели. Что уже умеете, где ошибаетесь.</p></div></div>
+  <div class="card"><span class="n">2</span><div><h3>Разбор 15 минут</h3><p>Смотрим ваш опыт, знания и цели. Что уже умеете и что мешает двигаться дальше.</p></div></div>
   <div class="card"><span class="n">3</span><div><h3>Личный план и 10 уроков</h3><p>Получаете маршрут и старт бесплатных занятий с наставником.</p></div></div>
  </div>
 </div></section>
@@ -221,7 +224,7 @@ footer p+p{margin-top:10px}
 <section class="band" id="program" style="background:#181818"><div class="wrap split">
  <div>
   <h2>Программа 10 уроков</h2>
-  <p class="lead">Уроки 1–3 проходят на демосчёте: учимся без риска для денег. На реальный счёт переходим, только когда вы готовы. Темп подстраиваем под ваш уровень.</p>
+  <p class="lead">Уроки проходят на учебном демосчёте: разбираемся в механике рынка без риска для денег. Темп подстраиваем под ваш уровень.</p>
  </div>
  <ul class="prog" id="prog"></ul>
 </div></section>
@@ -230,7 +233,7 @@ footer p+p{margin-top:10px}
  <div>
   <h2>Практика, а не лекции</h2>
   <p class="lead">По конусу опыта Эдгара Дейла человек запоминает около 10% прочитанного и до 70% того, что проговорил и сделал сам. Поэтому каждый урок — это работа в терминале.</p>
-  <p class="quote">Мы не продаём лекции. Мы вместе садимся и нажимаем кнопки.</p>
+  <p class="quote">Мы не продаём лекции. Вы сами работаете в терминале, наставник рядом.</p>
   <a class="btn main" href="#form" data-cta="practice" style="margin-top:24px">Диагностика бесплатно →</a>
  </div>
  <div class="cone" id="cone"></div>
@@ -249,42 +252,42 @@ footer p+p{margin-top:10px}
  <p class="lead">Мы не уговариваем. Объясняем, как есть, а решение за вами.</p>
  <div class="grid g2 obj" style="margin-top:20px">
   <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8" cy="8" r="1.3" class="f"/><circle cx="16" cy="8" r="1.3" class="f"/><circle cx="12" cy="12" r="1.3" class="f"/><circle cx="8" cy="16" r="1.3" class="f"/><circle cx="16" cy="16" r="1.3" class="f"/></svg></span><div><h3>«Это казино»</h3><p>Казино — это ставка наугад. Трейдинг — сделка по плану: заранее известны вход, стоп и размер риска. Но риск остаётся всегда, и гарантий нет.</p></div></div>
-  <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><div><h3>«Это мошенничество»</h3><p>Деньги на вашем счёте у выбранной вами площадки, доступа к нему у нас нет. За обучение не платите. Историю торговли наставника можно проверить. <a href="#" id="monitor">Открыть мониторинг</a></p></div></div>
-  <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l6 6 4-4 8 8"/><path d="M15 17h6v-6"/></svg></span><div><h3>«Я потеряю деньги»</h3><p>Можете. Поэтому начинаем на демосчёте, а на реальном рискуем не больше 1–2% депозита на сделку. Как работают потери — ниже.</p></div></div>
+  <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><div><h3>«Это мошенничество»</h3><p>За обучение вы не платите и никому не переводите деньги. Мы не принимаем средства в управление и не открываем счета за вас. Работаем открыто: реквизиты и контакты — внизу страницы.</p></div></div>
+  <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l6 6 4-4 8 8"/><path d="M15 17h6v-6"/></svg></span><div><h3>«Я потеряю деньги»</h3><p>Можете. Поэтому уроки идут на учебном демосчёте, без реальных денег. И сразу учим рисковать не больше 1–2% депозита на сделку — как это работает, ниже.</p></div></div>
   <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h4v-4h4v-4h4V7h4"/><circle cx="4" cy="19" r="1.2" class="f"/></svg></span><div><h3>«Это слишком сложно»</h3><p>Термины и терминал разбираем по шагам, на вашем экране. Вы повторяете, наставник поправляет.</p></div></div>
   <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10M7 21h10"/><path d="M8 3c0 5 8 5 8 9s-8 4-8 9M16 3c0 5-8 5-8 9s8 4 8 9"/></svg></span><div><h3>«Это быстрый доход»</h3><p>Нет. Навык строится месяцами, а комиссии, спред и убыточные сделки — обычная часть работы. Убытки мы не прячем, показываем и разбираем.</p></div></div>
-  <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 017.6-1.7"/><circle cx="12" cy="16" r="1.3" class="f"/></svg></span><div><h3>«Потом заставят купить курс»</h3><p>Нет. 10 уроков бесплатные, после них вы ничего не обязаны покупать. Можете торговать сами: мы зарабатываем на комиссии биржи, а не на вас.</p></div></div>
+  <div class="card"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 017.6-1.7"/><circle cx="12" cy="16" r="1.3" class="f"/></svg></span><div><h3>«Потом заставят купить курс»</h3><p>Нет. 10 уроков бесплатные, после них вы ничего не обязаны покупать. Более глубокая работа 1-на-1 — только если вы сами захотите.</p></div></div>
  </div>
 </div></section>
 
 <section class="band risk" style="background:#181818"><div class="wrap split">
  <div>
-  <h2>Реальные риски: как теряют депозит</h2>
-  <p class="lead">Большинство новичков теряют деньги не из-за плохого анализа, а из-за кредитного плеча и отсутствия стопа. Вот простой пример.</p>
-  <p class="micro" style="text-align:left;margin-top:14px">Брокеры обязаны предупреждать: большинство розничных счетов при торговле CFD с плечом теряют деньги.</p>
+  <h2>Реальные риски: почему важен размер риска</h2>
+  <p class="lead">Новички чаще всего теряют деньги не из-за плохого анализа, а из-за слишком большого риска в одной сделке и отсутствия стопа. Пример на учебном депозите.</p>
+  <p class="micro" style="text-align:left;margin-top:14px">Для сравнения: если рисковать по 25% на сделку, после 4 неудачных сделок подряд от депозита останется около 32%.</p>
  </div>
  <div>
   <ol class="chain">
-   <li><span>Депозит</span><b>$100</b></li>
-   <li><span>Плечо 1:100 — позиция</span><b>$10 000</b></li>
-   <li><span>Цена против вас</span><b>−1%</b></li>
-   <li class="bad"><span>Убыток</span><b>−$100 = весь депозит</b></li>
+   <li><span>Учебный депозит</span><b>100%</b></li>
+   <li><span>Риск на сделку</span><b>1%</b></li>
+   <li><span>10 неудачных сделок подряд</span><b>−9,6%</b></li>
+   <li class="good"><span>Осталось — можно продолжать</span><b>90,4%</b></li>
   </ol>
   <div class="card" style="margin-top:14px"><h3>Как мы с этим работаем</h3>
-   <ul class="rules"><li>Первые уроки — на демосчёте, без риска для денег</li><li>Риск на сделку — не больше 1–2% депозита</li><li>Стоп ставим до входа, не после</li><li>Считаем комиссии и спред в каждой сделке</li><li>Лимит убытка на день: достигли — торговля закончена</li></ul>
+   <ul class="rules"><li>Учимся на демосчёте, без риска для денег</li><li>Риск на сделку — не больше 1–2% депозита</li><li>Стоп ставим до входа, не после</li><li>Считаем комиссии и спред в каждой сделке</li><li>Лимит убытка на день: достигли — торговля закончена</li></ul>
   </div>
  </div>
 </div></section>
 
 <section class="band" style="background:var(--y);color:#141414"><div class="wrap split">
  <div>
-  <h2>Почему это бесплатно</h2>
-  <p style="font-size:17px;max-width:56ch">Мы партнёры бирж и брокеров. Когда вы открываете счёт по нашей ссылке, площадка платит нам часть своей комиссии. С вас — ни копейки сверху.</p>
+  <h2>Как устроено обучение</h2>
+  <p style="font-size:17px;max-width:56ch">Бесплатная часть — полноценная: диагностика и 10 практических уроков. После неё вы сами решаете, нужна ли более глубокая работа.</p>
  </div>
  <div class="grid" style="margin-top:20px">
-  <div class="card" style="background:#141414;border:0"><h3 style="color:var(--y)">Биржу выбираете сами</h3><p>Не навязываем площадку: подберём под вашу страну и задачи.</p></div>
-  <div class="card" style="background:#141414;border:0"><h3 style="color:var(--y)">Деньги только у вас</h3><p>Счёт открыт на ваше имя. У нас нет к нему доступа.</p></div>
-  <div class="card" style="background:#141414;border:0"><h3 style="color:var(--y)">Нам выгоден ваш плюс</h3><p>Сольёте депозит и уйдёте — мы ничего не заработаем. Поэтому учим аккуратно.</p></div>
+  <div class="card" style="background:#141414;border:0"><h3 style="color:var(--y)">Бесплатно: диагностика и 10 уроков</h3><p>Разбор вашей ситуации, личный план и практика на учебном демосчёте с наставником.</p></div>
+  <div class="card" style="background:#141414;border:0"><h3 style="color:var(--y)">По желанию: наставничество 1-на-1</h3><p>Более глубокая индивидуальная работа: доводим вашу стратегию, разбираем ваши сделки, ведём до устойчивого навыка.</p></div>
+  <div class="card" style="background:#141414;border:0"><h3 style="color:var(--y)">В любом случае: решаете вы</h3><p>Никаких обязательств и навязанных покупок. Можно остановиться после бесплатной части и продолжить самостоятельно.</p></div>
  </div>
 </div></section>
 
@@ -306,14 +309,14 @@ footer p+p{margin-top:10px}
     <input type="radio" name="exp" id="x2" value="до года"><label for="x2">До года</label>
     <input type="radio" name="exp" id="x3" value="1+ год"><label for="x3">1+ год</label>
    </div>
-   <span class="l" style="display:block;font-weight:700;font-size:14px;margin:16px 0 8px">Капитал для старта</span>
+   <span class="l" style="display:block;font-weight:700;font-size:14px;margin:16px 0 8px">Ваша цель</span>
    <div class="opts">
-    <input type="radio" name="cap" id="c1" value="до $300"><label for="c1">до $300</label>
-    <input type="radio" name="cap" id="c2" value="$300–1000"><label for="c2">$300–1000</label>
-    <input type="radio" name="cap" id="c3" value="$1000+"><label for="c3">$1000+</label>
+    <input type="radio" name="goal" id="c1" value="разобраться с нуля"><label for="c1">С нуля</label>
+    <input type="radio" name="goal" id="c2" value="навести систему"><label for="c2">Навести систему</label>
+    <input type="radio" name="goal" id="c3" value="понять, моё ли это"><label for="c3">Понять, моё ли</label>
    </div>
    <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
-   <label class="agree"><input type="checkbox" id="agree" checked><span>Согласен с <a href="#privacy">политикой конфиденциальности</a> и понимаю, что торговля связана с риском потери средств.</span></label>
+   <label class="agree"><input type="checkbox" id="agree" checked><span>Согласен с <a href="privacy.html" target="_blank">политикой конфиденциальности</a> и даю согласие на обработку персональных данных.</span></label>
    <div class="err" id="e2"></div>
    <button class="btn" type="submit" id="send">Записаться на диагностику</button>
    <p class="micro">Без оплаты · Никакого спама · Только по делу</p>
@@ -335,8 +338,9 @@ footer p+p{margin-top:10px}
 
 <footer><div class="wrap">
  <p><b style="color:#ccc">365 Trade</b> — образовательный проект. Мы не управляем средствами клиентов, не даём индивидуальных инвестиционных рекомендаций и не гарантируем доход.</p>
- <p>Предупреждение о рисках: торговля на Форекс, CFD и криптовалютах связана с высоким риском и может привести к потере всех вложенных средств. Прошлые результаты не гарантируют будущих. Торгуйте только средствами, потерю которых можете себе позволить.</p>
- <p id="privacy">Политика конфиденциальности · Контакты: <span id="mail">info@365trade.pro</span> · Реквизиты: ИП/ООО — заполнить</p>
+ <p>Предупреждение о рисках: торговля на финансовых рынках связана с высоким риском и может привести к потере вложенных средств. Прошлые результаты не гарантируют будущих. Материалы сайта носят образовательный характер и не являются индивидуальной инвестиционной рекомендацией.</p>
+ <p class="contacts"><a class="tg" href="https://t.me/odor97" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2AABEE"/><path d="M5.4 11.8l11.3-4.4c.5-.2 1 .1.8.9l-1.9 9c-.1.6-.5.8-1 .5l-2.9-2.1-1.4 1.4c-.2.2-.3.3-.6.3l.2-3 5.4-4.9c.2-.2 0-.3-.3-.1l-6.7 4.2-2.9-.9c-.6-.2-.6-.6.1-.9z" fill="#fff"/></svg><span>@odor97</span></a> · <a href="privacy.html">Политика конфиденциальности</a></p>
+ <p>ИП Серяков Максим Аркадьевич · ИНН 540823436867 · ОГРНИП 316532100067690<br>Адрес: Московская обл., КП «Ели Estate», д. Поджигородово, ул. Липовая, д. 1А</p>
  <p>Сайт не является частью Facebook или Meta Platforms, Inc.</p>
 </div></footer>
 
@@ -347,24 +351,23 @@ footer p+p{margin-top:10px}
 /* === НАСТРОЙКИ: заполнить перед запуском === */
 const CONFIG={
  webhook:'',                               // URL вашего обработчика (Make/n8n/сервер → TG-бот + CRM)
- tgManager:'https://t.me/your_manager',    // личка менеджера/наставника
+ tgManager:'https://t.me/odor97',    // личка менеджера/наставника
  tgChannel:'https://t.me/+cUCZt3R5TxphMTQ0',
- monitor:'#'                               // ссылка на Myfxbook / стейтмент
 };
 const STD=['Lead','ViewContent','InitiateCheckout','Contact'];
 const fire=(e,d,o)=>{try{window.fbq&&fbq(STD.includes(e)?'track':'trackCustom',e,d||{},o||{})}catch(_){}};
 
 const lessons=[
- ['Терминал и демосчёт','Настраиваем терминал и открываем демосчёт: торгуем виртуальными деньгами, без риска.'],
- ['Риск-менеджмент на демо','Сколько ставить на сделку, где стоп, как работает плечо. Отрабатываем на демосчёте.'],
- ['Технический анализ на демо','Уровни, тренд, структура рынка. Читаем график, а не гадаем — всё ещё без риска.'],
+ ['Терминал и демосчёт','Настраиваем терминал и открываем учебный демосчёт: работаем с виртуальными деньгами, без риска.'],
+ ['Риск-менеджмент','Сколько рисковать на сделку, где ставить стоп, как считать размер позиции.'],
+ ['Технический анализ','Уровни, тренд, структура рынка. Читаем график, а не гадаем.'],
  ['Индикаторы','Какие индикаторы работают в связке и как не утонуть в сигналах.'],
  ['Фундаментал и новости','Календарь, ставки, отчёты. Когда новости двигают рынок и когда лучше не входить.'],
  ['Психология трейдера','Страх, жадность, отыгрыш. Правила, которые защищают от самого себя.'],
- ['Своя стратегия','Собираем систему под ваш характер, время и капитал.'],
- ['Живая сделка с наставником','Переход на реальный счёт — только когда вы готовы. Площадку выбираете сами, счёт на ваше имя. Минимальный риск, наставник рядом.'],
+ ['Своя стратегия','Собираем систему правил под ваш характер и время.'],
+ ['Разбор сделки с наставником','Открываем сделку на демосчёте по вашему плану и разбираем её вместе с наставником.'],
  ['Журнал сделок','Учимся разбирать свои сделки и находить ошибки по цифрам.'],
- ['План дальше','Торговать самостоятельно, продолжить с наставником или подключить автоматизацию — решаете вы.']
+ ['План дальше','Продолжить самостоятельно, или перейти к более глубокой работе 1-на-1 — решаете вы.']
 ];
 const prog=document.getElementById('prog');
 prog.innerHTML=lessons.map((l,i)=>`<li><button type="button" aria-expanded="false"><span class="k">${String(i+1).padStart(2,'0')}</span><span>${l[0]}</span><span class="pl">+</span></button><div class="ans">${l[1]}</div></li>`).join('');
@@ -375,10 +378,10 @@ const coneEl=document.getElementById('cone');
 coneEl.innerHTML=cone.map((c,i)=>`<div class="bar${i===3?' hot':''}"><span class="t">${c[0]}</span><div class="tr"><div class="f" data-w="${c[1]}">${c[1]}%</div></div></div>`).join('');
 
 const cases=[
- ['М','Мария','бухгалтер','Пришла с нуля, без опыта в трейдинге.','За три месяца сформировали её собственную стратегию на индикаторном анализе.','Торгует самостоятельно, работаем вместе больше двух лет — сейчас скорее партнёр, чем ученица.'],
- ['В','Владимир','владелец сети магазинов на маркетплейсах','Большой опыт, перепробовал много стратегий, результат скакал.','Подобрали автоматизированную торговлю, которая подошла именно ему.','Стабилизировал процент прибыльных сделок.'],
- ['Т','Тимур','','Торговал только бинарными опционами.','Курс по фундаментальному анализу и работе с новостями.','Перешёл к осознанному трейдингу.'],
- ['А','Алсу','финансовый аналитик в крупной компании','Разбиралась в рынке ценных бумаг, но он показался медленным.','Перешли на валютный рынок, торгуем вместе больше трёх лет.','Устойчивое понимание технических процессов и того, как формируется прибыль.']
+ ['М','Мария','бухгалтер','Пришла с нуля, без опыта на рынке.','За три месяца собрали её собственную систему анализа на индикаторах.','Сама анализирует графики и считает риск в каждой сделке. Занимаемся вместе больше двух лет.'],
+ ['В','Владимир','владелец сети магазинов на маркетплейсах','Большой опыт, перепробовал много стратегий, но без системы — результаты были нестабильными.','Навели порядок в правилах и собрали его стратегию в чёткую систему.','Работает по чётким правилам и ведёт журнал сделок.'],
+ ['Т','Тимур','','Действовал хаотично, на высокорисковых инструментах.','Прошли фундаментальный анализ и работу с новостями.','Перешёл к осознанному подходу: сначала план и риск, потом сделка.'],
+ ['А','Алсу','финансовый аналитик в крупной компании','Работала с рынком ценных бумаг, хотела глубже разобраться в техническом анализе.','Занимаемся вместе больше трёх лет: технический анализ и структура рынка.','Уверенно читает графики и понимает логику входа и выхода из сделки.']
 ];
 const cs=document.getElementById('cases');
 cs.innerHTML=cases.map(c=>`<article class="card case"><div class="av"><i>${c[0]}</i><div><b>${c[1]}</b>${c[2]?`<small>${c[2]}</small>`:''}</div></div><dl><div><dt>Было</dt><dd>${c[3]}</dd></div><div><dt>Что сделали</dt><dd>${c[4]}</dd></div><div><dt>Сейчас</dt><dd>${c[5]}</dd></div></dl></article>`).join('');
@@ -387,16 +390,14 @@ document.getElementById('prev').onclick=()=>step(-1);document.getElementById('ne
 cs.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});cs.tabIndex=0;
 
 const faq=[
- ['Это развод?','Нет. За обучение вы не платите, деньги лежат на вашем счёте у выбранной вами площадки, доступа к нему у нас нет. Мы зарабатываем на партнёрской комиссии биржи.'],
- ['Нужен ли опыт?','Нет. Начать можно с нуля. Если опыт есть — на диагностике найдём, где вы теряете деньги.'],
- ['Сколько нужно денег для старта?','Нисколько: начинаем на демосчёте. Сумму для реальной торговли подберём на диагностике — под ваши цели и допустимый риск.'],
- ['Можно ли потерять деньги?','Да, трейдинг — это риск, в том числе потери всего депозита. Поэтому сначала демосчёт и риск-менеджмент: размер позиции, стоп, лимит убытка.'],
- ['Какие биржи и брокеры?','Любые на ваш выбор. Подскажем площадки, которые работают в вашей стране.'],
- ['Что будет после 10 уроков?','Вы решаете сами: торговать самостоятельно, продолжить с наставником в платном формате или подключить торговых роботов. Никаких обязательств.']
+ ['Это развод?','Нет. За обучение вы не платите и никому не переводите деньги. Мы не принимаем средства в управление и не открываем счета за вас. Работаем открыто как ИП — реквизиты внизу страницы.'],
+ ['Нужен ли опыт?','Нет. Начать можно с нуля. Если опыт есть — на диагностике найдём, что мешает двигаться дальше.'],
+ ['Что нужно для старта?','Компьютер или телефон и желание разобраться. Обучение бесплатное и проходит на учебном демосчёте.'],
+ ['Можно ли потерять деньги?','Да, торговля на финансовых рынках — это риск, в том числе потери всех вложенных средств. Поэтому учимся на демосчёте и начинаем с риск-менеджмента: размер позиции, стоп, лимит убытка.'],
+ ['Что будет после 10 уроков?','Вы решаете сами: продолжить самостоятельно, или перейти к более глубокой работе 1-на-1 с наставником. Никаких обязательств.']
 ];
 document.getElementById('faq').innerHTML=faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
 
-document.getElementById('monitor').href=CONFIG.monitor;
 
 /* UTM + FB macros */
 const qs=new URLSearchParams(location.search);const utm={};
@@ -432,13 +433,13 @@ f.addEventListener('submit',async e=>{e.preventDefault();
  if(F.company.value)return;
  if(!name||!/^(@?[a-zA-Z0-9_]{4,32}|\+?[\d\s()-]{7,20})$/.test(contact)){e1.textContent='Укажите имя и Telegram (@username) или телефон';return}
  if(!document.getElementById('agree').checked){e2.textContent='Нужно согласие с политикой конфиденциальности';return}
- const lead={name,contact,exp:(F.exp.value||'не указан'),cap:(F.cap.value||'не указан'),page:location.href.split('?')[0],...utm,event_id:'lead_'+Date.now()};
+ const lead={name,contact,exp:(F.exp.value||'не указан'),goal:(F.goal.value||'не указана'),page:location.href.split('?')[0],...utm,event_id:'lead_'+Date.now()};
  const btn=document.getElementById('send');btn.disabled=true;btn.textContent='Отправляем…';
  if(CONFIG.webhook){try{await fetch(CONFIG.webhook,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(lead)})}catch(_){}}
  fire('Lead',{content_name:'diagnostics'},{eventID:lead.event_id});
- try{window.ym&&ym(114802514,'reachGoal','lead_diagnostics',{exp:lead.exp,cap:lead.cap})}catch(_){}
- try{window.gtag&&gtag('event','generate_lead',{form:'diagnostics',experience:lead.exp,capital:lead.cap})}catch(_){}
- const msg=`Здравствуйте! Я ${name}, хочу записаться на диагностику 365 Trade. Опыт: ${lead.exp}, капитал: ${lead.cap}.`;
+ try{window.ym&&ym(114802514,'reachGoal','lead_diagnostics',{exp:lead.exp,goal:lead.goal})}catch(_){}
+ try{window.gtag&&gtag('event','generate_lead',{form:'diagnostics',experience:lead.exp,goal:lead.goal})}catch(_){}
+ const msg=`Здравствуйте! Я ${name}, хочу записаться на диагностику 365 Trade. Опыт: ${lead.exp}, цель: ${lead.goal}.`;
  document.getElementById('tgw').href=CONFIG.tgManager+'?text='+encodeURIComponent(msg);
  f.classList.add('sent');f.scrollIntoView({block:'center'});
 });
